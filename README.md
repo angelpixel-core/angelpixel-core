@@ -58,14 +58,19 @@ Senior Backend & Platform Engineer and End-to-End Solutions Builder focused on *
 ## Ecosystem Architecture Map
 
 ```mermaid
-flowchart LR
-    Identity["Identity Service · Multi-Tenant IAM"] --> Orders["Order Processor · Rails + Packwerk"]
-    Orders --> Invoicing["Invoice Platform · NestJS + SQS Outbox"]
-    Orders --> Payments["Payment Platform · Go + OpenAPI v1"]
-    SDK["Payment Ruby SDK · Zero-Deps + Circuit Breaker"] -.-> Payments
-    Payments --> Ledger["Financial Core Simulator · Deterministic Ledger"]
-    Ledger --> Recon["Reconciliation Pipeline · DuckDB + Polars"]
-    AI["AI Conversation Platform · FastAPI + SSE Outbox"] <--> Portal["AI Operations Portal · Next.js 14"]
+flowchart TD
+    subgraph Commerce["Commerce and Financial Flow"]
+        Identity["Identity Service (IAM)"] --> Orders["Order Processor (Rails)"]
+        Orders --> Invoicing["Invoice Platform (NestJS)"]
+        Orders --> Payments["Payment Platform (Go)"]
+        SDK["Payment Ruby SDK"] -.-> Payments
+        Payments --> Ledger["Financial Core Simulator"]
+        Ledger --> Recon["Reconciliation (DuckDB)"]
+    end
+
+    subgraph AIPlatform["AI Conversation Platform"]
+        Portal["AI Operations Portal (Next.js)"] --> AI["AI Conversation API (FastAPI + SSE)"]
+    end
 ```
 
 ---
