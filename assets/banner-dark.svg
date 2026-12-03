@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Angel Szymczak — Senior Backend &amp; Platform Engineer">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#161b22" />
+    </linearGradient>
+    <linearGradient id="accent-line-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.9" />
+      <stop offset="55%" stop-color="#3fb950" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#30363d" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#30363d" fill-opacity="0.55" />
+    </pattern>
+  </defs>
+
+  <!-- Outer card -->
+  <rect x="1" y="1" width="1198" height="238" rx="12" fill="url(#bg-dark)" stroke="#30363d" stroke-width="1.5" />
+
+  <!-- Subtle dot grid on right side -->
+  <rect x="740" y="16" width="440" height="208" rx="8" fill="url(#grid-dark)" />
+
+  <!-- Architectural node topology (right) -->
+  <g stroke="#30363d" stroke-width="1.5" fill="none">
+    <path d="M 820 82 L 950 82 L 950 158 L 1080 158" />
+    <path d="M 820 82 L 820 158 L 950 158" />
+    <path d="M 950 82 L 1080 82" />
+  </g>
+
+  <!-- Nodes -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.06em">
+    <!-- Node 1: CORE -->
+    <rect x="772" y="64" width="96" height="36" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1.2" />
+    <circle cx="788" cy="82" r="3.5" fill="#58a6ff" />
+    <text x="800" y="86" fill="#c9d1d9">CORE</text>
+
+    <!-- Node 2: PAYMENTS -->
+    <rect x="902" y="64" width="108" height="36" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1.2" />
+    <circle cx="918" cy="82" r="3.5" fill="#3fb950" />
+    <text x="930" y="86" fill="#c9d1d9">PAYMENTS</text>
+
+    <!-- Node 3: LEDGER -->
+    <rect x="772" y="140" width="96" height="36" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1.2" />
+    <circle cx="788" cy="158" r="3.5" fill="#58a6ff" />
+    <text x="800" y="162" fill="#c9d1d9">LEDGER</text>
+
+    <!-- Node 4: AI / OPS -->
+    <rect x="1032" y="64" width="96" height="36" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1.2" />
+    <circle cx="1048" cy="82" r="3.5" fill="#a371f7" />
+    <text x="1060" y="86" fill="#c9d1d9">AI / OPS</text>
+
+    <!-- Node 5: INFRA -->
+    <rect x="1032" y="140" width="96" height="36" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1.2" />
+    <circle cx="1048" cy="158" r="3.5" fill="#3fb950" />
+    <text x="1060" y="162" fill="#c9d1d9">CLOUD</text>
+  </g>
+
+  <!-- Left editorial typography -->
+  <text x="52" y="64" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.1em">
+    BACKEND · DISTRIBUTED SYSTEMS · FINANCIAL INFRASTRUCTURE · AI PLATFORMS
+  </text>
+
+  <text x="52" y="118" fill="#f0f6fc" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.02em">
+    Angel Szymczak
+  </text>
+
+  <text x="52" y="152" fill="#8b949e" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400">
+    Senior Backend &amp; Platform Engineer · End-to-End Solutions Builder
+  </text>
+
+  <!-- Accent divider -->
+  <rect x="52" y="178" width="420" height="2" rx="1" fill="url(#accent-line-dark)" />
+
+  <!-- Bottom metadata -->
+  <circle cx="57" cy="204" r="4" fill="#3fb950" />
+  <text x="70" y="208" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+    Open to Senior / Staff / Principal Roles &amp; High-Impact Systems · Remote (US / EU / LATAM)
+  </text>
+</svg>
